@@ -1,12 +1,33 @@
+* [Abstract](#abstract)
+
 * [Introduction](#introduction)
 
-* [Project Overview](#project-overview)
+* [Transient Analysis](#transient-analysis)
 
-## Introduction	
-Infineon Designer is the first online prototyping engine combining analog and digital simulation functionalities in an internet application. Requiring a web browser only, it is a perfect match for supporting customers in selecting the right product for a defined application. Infineon Designer works intuitively in a very short time and neither installation nor licenses are needed.
+## Abstract
+													
+Infineon Designer is the first program capable of simulating both an electrical circuit and a microcontroller. The main goal of this project is to validate the simulation results of a digitally controlled buck converter topology. As the project is still in progress just a brief introduction is given.
 
-## Project Overview
-The EAL task was to create and to simulate circuits. Therefore a lot of circuits application notes from the Infineon homepage were used. Also all circuits from the different projects of the EAL were implemented. For example the PINUS Board which is employed to drive the motors of the drones.
+## Introduction
+
+The following figure shows the main layout of the buck topology used in this project. Both, the input and the output voltage are measured with a voltage divider. The XMC-1100 microcontroller is used for PWM regulation.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
-_PINUS Board Simulation_
+_Buck Converter Schematic_
+
+The next figure shows the PCB Layout of the project.
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
+_PCB Layout_
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
+_3D Model_
+
+A PID controller regulates the PWM output of the microcontroller according to the output voltage. The two time controlled switches perform a rapid change of the load resistor. The switching frequency of the PWM signal is 80\,kHz.
+
+## Transient Analysis
+
+The transient analysis of the buck converter design is shown in figure \ref{fig:Transient}. Validation of the derived results will be done soon.
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
+_Transient Analysis_
