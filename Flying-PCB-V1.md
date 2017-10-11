@@ -1,6 +1,13 @@
+* [Abstract](#abstract)
+
 * [Introduction](#introduction)
 
-* [Project Overview](#project-overview)
+* [Hardware Description](#hardware-description)
+
+* [PCB Layout](#pcb-layout)
+
+* [Suggested Improvements for Further Versions](#Suggested-improvements-for-further-versions)
+
 
 ## Abstract	
 											
