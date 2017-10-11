@@ -79,11 +79,11 @@ _PINUS Board Simulation_
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31446958-1c5fcf94-aea1-11e7-8f34-c0c84deb6237.png)   
 _PINUS Board Simulation_
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31446485-4e4d505e-aea0-11e7-9231-8b7e2016cc40.png)   
 _PINUS Board Simulation_
 
 ### Schematics
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31446502-50075e9e-aea0-11e7-9daa-3a94e1094352.png)   
 _PINUS Board Simulation_
 
