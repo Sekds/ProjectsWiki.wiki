@@ -1,14 +1,14 @@
-* [Abstract](#abstract)
-
 * [Introduction](#introduction)
+
+* [Project Overview](#project-overview)
 
 * [Transient Analysis](#transient-analysis)
 
-## Abstract
+## Introduction
 													
 Infineon Designer is the first program capable of simulating both an electrical circuit and a microcontroller. The main goal of this project is to validate the simulation results of a digitally controlled buck converter topology. As the project is still in progress just a brief introduction is given.
 
-## Introduction
+## Project Overview
 
 The following figure shows the main layout of the buck topology used in this project. Both, the input and the output voltage are measured with a voltage divider. The XMC-1100 microcontroller is used for PWM regulation.
 
