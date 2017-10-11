@@ -11,11 +11,11 @@
 ## Abstract													
 Many huge companies are working and improving on different concepts of wireless charging. The automotive industry uses wireless charging for different on-board applications. Moreover there are projects on using the wireless charging technique for charging an E-car during driving. Currently realized wireless charging applications are more focused on daily used devices such as smartphones, wearable devices and others.
 
-Wireless charging is a huge topic for which several standards are defined where the AIRFUEL standard is probably the most promising of the standards, regarding efficiency and convenience factor. This standard is split up into two independent standards, the AIRFUEL resonance standard (former Rezence standard) and the AIRFUEL inductive standard, where the inductive standard is comparable to the Qi standard. Wireless smartphone charging is currently realized with the Qi standard which operates in the range of some hundreds $kHz$ with closely inductive coupled coils. The AIRFUEL resonant standard in contrast operates at $6.78MHz$ with the principle of loosely coupled inductive resonance energy transport. Due to the loose coupling, the size of the Rx and Tx coil can vary and the distance between them can be much higher compared to a tightly coupled system.				
+Wireless charging is a huge topic for which several standards are defined where the AIRFUEL standard is probably the most promising of the standards, regarding efficiency and convenience factor. This standard is split up into two independent standards, the AIRFUEL resonance standard (former Rezence standard) and the AIRFUEL inductive standard, where the inductive standard is comparable to the Qi standard. Wireless smartphone charging is currently realized with the Qi standard which operates in the range of some hundreds kHz with closely inductive coupled coils. The AIRFUEL resonant standard in contrast operates at 6.78 MHz with the principle of loosely coupled inductive resonance energy transport. Due to the loose coupling, the size of the Rx and Tx coil can vary and the distance between them can be much higher compared to a tightly coupled system.				
 
 ## Introduction
 	
-The aim is to rebuild an existing board from EPC, see figure \ref{fig:EPC9506}, further called amplifier board, based on GaN drivers and GaN MosFET's. The amplifier board includes the pre-regulator, an oscillator, a full bridge and a ZVS coil. Onto this amplifier board a transmitting coil can then be connected. The new board design should fulfill the same tasks as the EPC Board but build up with silicon MosFET's and IFX components. Further the pre-regulator circuit is completely new and uses a XMC to measure the output voltage of the step down converter which is an IFX81481. The pre-regulator, controls the supply voltage for the following full bridge. The full bridge works in ZVS mode and delivers the power for the transmitting coil. 
+The aim is to rebuild an existing board from EPC, see the subsequent figure, further called amplifier board, based on GaN drivers and GaN MosFET's. The amplifier board includes the pre-regulator, an oscillator, a full bridge and a ZVS coil. Onto this amplifier board a transmitting coil can then be connected. The new board design should fulfill the same tasks as the EPC Board but build up with silicon MosFET's and IFX components. Further the pre-regulator circuit is completely new and uses a XMC to measure the output voltage of the step down converter which is an IFX81481. The pre-regulator, controls the supply voltage for the following full bridge. The full bridge works in ZVS mode and delivers the power for the transmitting coil. 
 
 ![epc9506](https://user-images.githubusercontent.com/32700804/31436264-beb6e788-ae82-11e7-9f48-483261a02090.jpg)    
 _EPC9506 amplifier board used as reference design_
@@ -30,7 +30,7 @@ _Rx coil - device board_
 
 The XMC is additionally used for the data transfer observation between the BLE (bluetooth low energy) -module, placed on the amplifier board and the device. A fairly intelligent system, fulfilling the AIRFUEL resonant standard will be build up. Many simulations and measurements are preformed to obtain knowledge about the functionality of the system. 
 
-The general purpose of wireless power transfer (WPT) system is shown in the next figure. To understand the system, one should start at the power supply which is a DC supply. With a power amplification, in practice a full bridge working in ZVS mode, is used for the voltage conversion to AC. Via coils a power transfer is adjusted. It is important to get a resonant circuit to reach an optimum power factor. The resonator coil of Rx and Tx are coupled and operate at $6,78MHz$. The alternating voltage at the PRU is converted to the desired DC voltage of the load. The information, provided from the PRU via bluetooth (BLE) is used by the PTU to control the power amplification, simply the voltage which shall be used to feed the PRU.  
+The general purpose of wireless power transfer (WPT) system is shown in the next figure. To understand the system, one should start at the power supply which is a DC supply. With a power amplification, in practice a full bridge working in ZVS mode, is used for the voltage conversion to AC. Via coils a power transfer is adjusted. It is important to get a resonant circuit to reach an optimum power factor. The resonator coil of Rx and Tx are coupled and operate at 6,78 MHz. The alternating voltage at the PRU is converted to the desired DC voltage of the load. The information, provided from the PRU via bluetooth (BLE) is used by the PTU to control the power amplification, simply the voltage which shall be used to feed the PRU.  
 
 ![wpt](https://user-images.githubusercontent.com/32700804/31436290-d36e3564-ae82-11e7-9b28-25092ed5db20.png)   
 _Wireless power transfer system principle_
@@ -38,26 +38,26 @@ _Wireless power transfer system principle_
 The interface between the XMC and the BLE module will be established via UART. 
 
 ## BLE module
-To get familiar with the BLE module from Nordic Semiconductor, the development kit nRF51 is used for testing and programming. Nordic provides a quasi finished software which fulfills the AIRFUEL standard. The development kit is shown in figure \ref{fig:NSDK}.
+To get familiar with the BLE module from Nordic Semiconductor, the development kit nRF51 is used for testing and programming. Nordic provides a quasi finished software which fulfills the AIRFUEL standard. The development kit is shown in the next figure:
 
 ![nsdk](https://user-images.githubusercontent.com/32700804/31436312-ded0456e-ae82-11e7-960b-3ad6b474f2cc.jpg)   
-_NRF51 - Development kit from Nordic Semiconductor_
+_nRF51 - Development kit from Nordic Semiconductor_
 
 ## Simulation
 To get a good understanding of the whole system a simulation is necessary. With its help a first estimation of the behaviour and the losses can be done and here especially where the losses are occurring. 
-In the moment there are various simulations on LTSpice and TI-TINA existing. In the LTSpice simulations, see figure \ref{fig:LTSpice_Sim_fullbridge}, the full bridge part of the power amplifier board is simulated. 
+At the moment there are various simulations on LTSpice and TI-TINA existing. In the LTSpice simulations, following figure, the full bridge part of the power amplifier board is simulated. 
 
 ![ltspice_sim_fullbridge](https://user-images.githubusercontent.com/32700804/31436317-e7575722-ae82-11e7-8dde-9d94ae8446a2.png)   
 _LTSpice simulation of the power amplifier full bridge_
 
 This part consists of the dead-time control, the GaN driver circuit with the LM5113, the full bridge with EPC2014 (40V GaN FETs) and the transmit coil.
-This simulation approach showed a clear disadvantage due to the worse simulation speed because of the driver model from the TI driver. To overcome this problem the driver model is substituted by pull up and pull down resistors and switches with the same behaviour as the internal switches of the LM5113 which can be seen in figure \ref{fig:driver_substitution}.
+This simulation approach showed a clear disadvantage due to the worse simulation speed because of the driver model from the TI driver. To overcome this problem the driver model is substituted by pull up and pull down resistors and switches with the same behaviour as the internal switches of the LM5113 which can be seen in the subsequent figure.
 
 ![driver_substitution](https://user-images.githubusercontent.com/32700804/31436326-f123bd18-ae82-11e7-9b39-f04812e9a18a.png)   
 _Driver substitution circuit for driving one MosFET_
 
 Recently this substitution was refined by importing the gate voltages of the original driver model to better fit the real world without suffering from a high loss in simulation speed.
-In addition to that, inductive parasitics where added to fit the simulated results to the real measured behaviour as seen in figure \ref{fig:simulation_refinement}.
+In addition to that, inductive parasitics where added to fit the simulated results to the real measured behaviour as seen in the next figure:
 
 ![ltspice_simulation_refinement](https://user-images.githubusercontent.com/32700804/31436741-1e3608d8-ae83-11e7-9dc6-451152cd27ec.png)   
 _Simulation refinement_
