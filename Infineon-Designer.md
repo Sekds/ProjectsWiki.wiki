@@ -5,6 +5,7 @@ Infineon Designer is the first online prototyping engine combining analog and di
 The EAL task was to create and to simulate circuits. Therefore a lot of circuits application notes from the Infineon homepage were used. Also all circuits from the different projects of the EAL were implemented. For example the PINUS Board which is employed to drive the motors of the drones.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)
+### PINUS Board Simulation
 
 The unique feature of the Infineon Designer is the combination of the analog simulation and the digital simulation. During the project more and more XMC Spice models were available. To test these models, small circuits were made.
 
