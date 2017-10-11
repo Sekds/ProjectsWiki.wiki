@@ -1,4 +1,4 @@
-* Introduction
+* [GitHub](https://github.com/) Introduction
 
 * Project Overview
 
