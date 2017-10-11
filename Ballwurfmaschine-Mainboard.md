@@ -6,7 +6,7 @@
 
 * [PCB Layout](#pcb-layout)
 
-* [Suggested Improvements for Further Versions](#Suggested-improvements-for-further-versions)
+* [Suggested Improvements for further Versions](#Suggested-improvements-for-further-versions)
 
 
 ## Abstract
