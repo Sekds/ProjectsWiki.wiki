@@ -9,47 +9,44 @@
 * [Suggested Improvements for Further Versions](#Suggested-improvements-for-further-versions)
 
 
-## Abstract	
-											
-Flying PCB Version 1 is a single four Layer PCB, frameless multicopter solution with only one Microcontroller XMC4500 for Flightcontrol and Motorcontrol.
+## Abstract
+												
+Flying PCB Version 2 is the sencond version of the frameless multicopter solution with only one Microcontroller XMC4500 for Flightcontrol and Motorcontrol. With Version two, integrated powerstages TDA21240 are used to drive the current for the BLDC motors.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442153-bcd620ec-ae95-11e7-8925-b2cffbb2a5b4.jpg)   
-_Flying PCB Version 1 with satellite receiver_
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442474-dacb36d6-ae96-11e7-9aac-e7d1cc9295df.png)   
+_Flying PCB version 1 with satellite receiver_
 
-## Introduction	
+## Introduction
 
-Flying PCB V1 was designed to fully integrate a quadcopter copter solution on one single PCB, with one Microcontroller XMC4500, including Flightcontroller and Motorcontrol for all four BLDC Motors with Blockkommutation as well as BEMF sensing. Invensense MPU9250 and Pressure Sensor DPS310 are the only external Sensors apart from the XMC4500.
+Flying PCB V2 was designed to fully integrate a quadcopter solution on one single PCB, with one Microcontroller XMC4500, including Flightcontroller and Motorcontrol for all four BLDC Motors with Blockkommutation as well as BEMF sensing. Invensense MPU9250 and Pressure Sensor DPS310 are the only external Sensors apart from the XMC4500. In this second version, three TDA21240 integrated power stages are used to drive one of the four BLDC motors, therefore 12 powerstages are used overall.
 
 ## Hardware description
 
-The Flying PCB V1 consists of one XMC4500-144Pin µC, power convertion from Bat+ to 5V and 3.3V including lots of buffer capacitors on each cantilever. The Blockdiagram is shown in figure \ref{fig:flying_pcb_blockdiagram}
+The Flying PCB V2 consists of one XMC4500-144Pin µC, power convertion from Bat+ to 5V and 3.3V including lots of buffer capacitors on each cantilever. As it can be seen in the Blockdiagram in figure  \ref{fig:flying_pcb_blockdiagram_v2}.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442161-c1755366-ae95-11e7-89ef-b921315f0478.png)   
-_Blockdiagram of the Flying PCB V1_
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442528-fc58b742-ae96-11e7-939f-5ce2a9e6addb.png)   
+_Blockdiagram of the flying PCB V2_
 
-The overview schematic design is shown in \ref{fig:flying_pcb_schematics_overview} where it can be seen, four instances of pinus inverter are added to the board.
+The overview schematic design is shown in \ref{fig:flying_pcb_schematics_overview_2} where it can be seen, four instances of the new inverter design, based on the TDA21240 are added to the board.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442173-cbcd6f88-ae95-11e7-94d8-ebd210ec5f5b.png)   
-_Schematics of the Flying PCB V1_
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442577-28fd2a30-ae97-11e7-8899-a52d929b0692.png)   
+_Schematics of the flying PCB V2_
 
-The pinus board layout is shown in \ref{fig:flying_pcb_pinus_schematics}, the main components are the dual Channel Mosfet BSC0925 with driver IR2301S. Compared to our Pinus design, no additional microcontroller is needed to control the four motors while this task is computed inside the main µC XMC4500-144pin. Current measurement (BEMF sensing) of all of the four times three phases are sensed.
+The inverter layout is shown in \ref{fig:flying_pcb_inverter_schematics}, the main components are the dual Channel Mosfet BSC0925 with driver IR2301S. Compared to our Pinus design, no additional microcontroller is needed to control the four motors while this task is computed inside the main µC XMC4500-144pin. Current measurement (BEMF sensing) of all of the four times three phases are sensed.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442176-d06c539c-ae95-11e7-90d2-4450fa560b79.png)   
-_Pinout GPIOs on the XMC4500_
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442584-2d053eb0-ae97-11e7-96c2-78689dda0787.png)   
+_Inverter layout for the flying PCB V2_
 
-The schematics of the sensors and Bluetooth can be seen in figure \ref{fig:flying_pcb_pinus_schematics_sensors}.
+## PCB layout
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442177-d1ce83a4-ae95-11e7-80fa-bb32e4b3450f.png)   
-_Schematic flying PCB Bluetooth and Sensors_
+The flying pcb consists of six Layers, where everything is within the standard pool of your manufacturers design rules to ensure low manufacturing costs and short time production. The six Layer board offers higher torsional stiffness compared to Version 1, where only four layers are used.
 
-## PCB Layout
-
-The flying pcb consists of 4 Layers, where everything is within the standard pool of your manufacturers design rules to ensure low manufacturing costs and short time production.
-
-
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442185-d6e3c700-ae95-11e7-8bc9-cfb260960775.png)   
-_Altium designer output for the Larix LTE PCB design_
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
 
 ## Suggested improvements for further Versions
 
-Somehow, the Netlist information in Altium designer was wrong and therefore some pins have been interchanged in the PCB only. The pinout was corrected already in the actual version v1.2.
+No design optimisation so far.
+
+
+
