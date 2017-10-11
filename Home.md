@@ -5,7 +5,7 @@ Project review and documentation developed during Fall 2016. [Infineon EAL ](htt
 
 * [[Infineon Designer|Infineon-Designer]]
 * [[Buck Converter|Buck-Converter]]
-* [[LCD & Terminal Shield|LCD-&-Terminal-Shield]]
+* [[LCD & Terminal Shield|LCD-and-Terminal-Shield]]
 * [[Electric Hoverboard|Electric-Hoverboard]]
 * [[Wireless Charging|Wireless-Charging]]
 * [[Flightcontroller DAVE Apps|Flightcontroller-DAVE-Apps]]
