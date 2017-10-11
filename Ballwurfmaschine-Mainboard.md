@@ -10,43 +10,36 @@
 
 
 ## Abstract
-												
-Flying PCB Version 2 is the sencond version of the frameless multicopter solution with only one Microcontroller XMC4500 for Flightcontrol and Motorcontrol. With Version two, integrated powerstages TDA21240 are used to drive the current for the BLDC motors.
+																								
+The ball throwing maschine (BWM) is a cooperation priject between MCI and Swarco Raiders. Within a project in the Master studies, a fully functional BWM is designed. The designed Mainboard will replace NI Industrial hardware for higher integration and lower costs due to mass production purpose. The 3d design is shown in the next figure.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442474-dacb36d6-ae96-11e7-9aac-e7d1cc9295df.png)   
-_Flying PCB version 1 with satellite receiver_
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31443105-c2c7e834-ae98-11e7-8416-da86deaf047a.png)   
+_3D design ball throwing maschine in altium designer_
 
 ## Introduction
 
-Flying PCB V2 was designed to fully integrate a quadcopter solution on one single PCB, with one Microcontroller XMC4500, including Flightcontroller and Motorcontrol for all four BLDC Motors with Blockkommutation as well as BEMF sensing. Invensense MPU9250 and Pressure Sensor DPS310 are the only external Sensors apart from the XMC4500. In this second version, three TDA21240 integrated power stages are used to drive one of the four BLDC motors, therefore 12 powerstages are used overall.
+This PCB is designed to be the mainboard for the American Football throwing maschine, which is designed within MCI in cooperation with our partner Swarco Raiders. The Mainboard contains one µController out of the cortex 4 family from Infineon (XMC4500) and provides Wifi access point, Audio module, daisy chain communication interface over Ethernet connectors as well as the interface for two Servocontroller and two Encoder. Several Digital I/Os are available on-board. A universal Motor control board is designed at the moment, where different motor types should be connected, namely Stepper motor with encoder, DC motor, Industrial Inverter, Industrial servo controller.
+The µC will get the desired ball position (receiver coordinates relative to the machine) and the hang time of the ball. Based on the Mathematical model of the ball and the machine, the trajectory and the needed angles as well as the ball speed will be calculated. The mainboard will be able to drive (closed loop) the actuators to reach the desired point. 
 
-## Hardware description
+## Hardware Description
 
-The Flying PCB V2 consists of one XMC4500-144Pin µC, power convertion from Bat+ to 5V and 3.3V including lots of buffer capacitors on each cantilever. As it can be seen in the Blockdiagram in the following figure.
+The Schematics are derived from the XMC4500 Relax kit, where additional interfaces for the Encoders including Level shift to 24V, an audio module, XBee Wifi module and the daisy chain communication is added. The schematics are shown in the following figure.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442528-fc58b742-ae96-11e7-939f-5ce2a9e6addb.png)   
-_Blockdiagram of the flying PCB V2_
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31443109-c699fb32-ae98-11e7-968f-0a4df762d26b.png)   
+_Ball throwing machine mainboard_
 
-The overview schematic design is shown in the subsequent figure where it can be seen, four instances of the new inverter design, based on the TDA21240 are added to the board.
+## PCB Layout
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442577-28fd2a30-ae97-11e7-8899-a52d929b0692.png)   
-_Schematics of the flying PCB V2_
+The PCB is realised within two Layers, all of the unused Pins from the XMC are connected to a header, in case of additional interfaces needed during the project development.
 
-The inverter layout is shown in the next figure, the main components are the dual Channel Mosfet BSC0925 with driver IR2301S. Compared to our Pinus design, no additional microcontroller is needed to control the four motors while this task is computed inside the main µC XMC4500-144pin. Current measurement (BEMF sensing) of all of the four times three phases are sensed.
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31443117-cf2d15d6-ae98-11e7-89e3-2800fe0bd615.png)   
+_Altium designer output for the Ball throwing machine design_
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442584-2d053eb0-ae97-11e7-96c2-78689dda0787.png)   
-_Inverter layout for the flying PCB V2_
+## Suggested Improvements for further Versions
 
-## PCB layout
+No design optimization so far, the PCB is ordered on 12.12.2016 and will be delivered within 10 Working days.
 
-The flying pcb consists of six layers, where everything is within the standard pool of your manufacturers design rules to ensure low manufacturing costs and short time production. The six Layer board offers higher torsional stiffness compared to Version 1, where only four layers are used.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
-_Altium designer output for the flying PCB design_
-
-## Suggested improvements for further Versions
-
-No design optimisation so far.
 
 
 
