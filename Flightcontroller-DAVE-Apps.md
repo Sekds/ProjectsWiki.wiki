@@ -26,7 +26,7 @@ _App configuration for FlyingPCB - Flightcontrol and control of power electronic
 
 ## Flightcontroller App
 
-The flightcontroller app is the top level app. Depending on the board selection different child apps are generated. By selecting \textit{Widefield} the resources for generating four independent PWM's are reserved. Selecting \textit{Larix} define the usage of the MCI-own daisy chain protocol. \textit{FlyingPCB} stands for the single chip solution of MCI. The cycle time of the control algorithm, the parameters for the three PID-controllers and also the scaling of the reference values can be done in a GUI. The yaw control depends on the direction of rotation of the four BLDC motors. Therefore these directions can be deposited in the flightcontroller app.
+The flightcontroller app is the top level app. Depending on the board selection different child apps are generated. By selecting _Widefield_ the resources for generating four independent PWM's are reserved. Selecting _Larix_ define the usage of the MCI-own daisy chain protocol. _FlyingPCB_ stands for the single chip solution of MCI. The cycle time of the control algorithm, the parameters for the three PID-controllers and also the scaling of the reference values can be done in a GUI. The yaw control depends on the direction of rotation of the four BLDC motors. Therefore these directions can be deposited in the flightcontroller app.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31440554-a736ded4-ae90-11e7-917c-b6b35d4f1489.jpg)   
 _Possible configurations in the top level app_
