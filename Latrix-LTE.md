@@ -37,7 +37,7 @@ The pcb constsis of 6 Layers, mainly to ensure save operating conditions, for sh
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
 _PINUS Board Simulation_
 
-## Suggested improvements for further Versions
+## Suggested Improvements for further Versions
 
 An automatic reset was implemented, where after 130ms stable power supply the Gemalto module was reset to get a defined initial state. This is necessary to startup the Gemalto module in save operating conditions. The automatic reset was taken from the reference design but it did not work as intended. The reset pin was then connected directly to the XMC GPRIO P3.2 (LED3). During software developement, the reset pin was used to restart the Gemalto module in case of malfunction.
 
