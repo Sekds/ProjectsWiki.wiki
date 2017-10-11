@@ -31,7 +31,7 @@ The flightcontroller app is the top level app. Depending on the board selection 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31440554-a736ded4-ae90-11e7-917c-b6b35d4f1489.jpg)   
 _Possible configurations in the top level app_
 
-## Remote control
+## Remote Control
 The remote control ca be SPEKTRUM's DX6i or any Android phone via Bluetooth. Two different modules have been implemented on the FlyingPCB. On the one hand the RN42 module and on the other hand Panasonic's PAN1026. The GUI of the Remote Control App allows to configure which control mode is used. Depending on this different communication protocols are implemented.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31440560-ac07a66e-ae90-11e7-8553-22319d052792.jpg)   
@@ -43,7 +43,7 @@ Different motion processing units from Invensense are used as IMU on the differe
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31440566-afeb6e82-ae90-11e7-95e9-1fc9410eedea.jpg)   
 _The MPU9x50 app allows to transform raw data into any coordinate system_
 
-## Block commutation with CCU8 and CCU4
+## Block Commutation with CCU8 and CCU4
 
 In sum 12 half bridged are controlled by one microcontroller to drive four motor independently. The BC_CCU8 app uses one CCU8 to drive a motor while the BC\_CCU4 app combines two CCU4 to get the same functionality. The app configuration allows to change the motor direction of rotation, takes dead time configuration and also the PWM-frequency that is applied to the half bridges.
 
