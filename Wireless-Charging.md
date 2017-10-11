@@ -87,11 +87,11 @@ The peak performance test is used to determine the optimal performance of the sy
 These test where all carried out under the same environmental conditions and with the same lab equipment and setting but with changing z-distance between Tx and Rx coil which has a high influence on the measured efficiencies Following measurements where carried out:
 
 - Peak performance with varying
- + distance
- + load
- + position
- + device board quantity
- + load and two device boards
+  + distance
+  + load
+  + position
+  + device board quantity
+  + load and two device boards
 - Load regulation with varying
  + load voltage
  + distance	
