@@ -2,51 +2,117 @@
 
 * [Introduction](#introduction)
 
-* [Hardware Description](#hardware-description)
+* [Requirements](#requirements)
 
-* [PCB Layout](#pcb-layout)
+* [LINUX Administration](#linux-administration)
 
-* [Suggested Improvements for Further Versions](#Suggested-improvements-for-further-versions)
+* [User Management](#user-management)
 
+* [Share Management](#share-management)
+
+* [GitLab Administration](#gitLab-administration)
+
+* [Git Client](#git-client)
+
+* [Summary](#summary)
 
 ## Abstract
-												
-Flying PCB Version 2 is the sencond version of the frameless multicopter solution with only one Microcontroller XMC4500 for Flightcontrol and Motorcontrol. With Version two, integrated powerstages TDA21240 are used to drive the current for the BLDC motors.
+													
+This section describes install, configuration and administration of the development server for the lab.
 
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442474-dacb36d6-ae96-11e7-9aac-e7d1cc9295df.png)   
-_Flying PCB version 1 with satellite receiver_
 
-## Introduction
+## Introduction	
 
-Flying PCB V2 was designed to fully integrate a quadcopter solution on one single PCB, with one Microcontroller XMC4500, including Flightcontroller and Motorcontrol for all four BLDC Motors with Blockkommutation as well as BEMF sensing. Invensense MPU9250 and Pressure Sensor DPS310 are the only external Sensors apart from the XMC4500. In this second version, three TDA21240 integrated power stages are used to drive one of the four BLDC motors, therefore 12 powerstages are used overall.
+On our daily work it is necessary to exchange documents internally and also externally with students. A central source code management system for the produced code is a must for our daily development. Also a documentation system for projects are necessary. Last but not least the system should be cost-efficient.
 
-## Hardware description
+## Requirements
 
-The Flying PCB V2 consists of one XMC4500-144Pin µC, power convertion from Bat+ to 5V and 3.3V including lots of buffer capacitors on each cantilever. As it can be seen in the Blockdiagram in the following figure.
-
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442528-fc58b742-ae96-11e7-939f-5ce2a9e6addb.png)   
-_Blockdiagram of the flying PCB V2_
-
-The overview schematic design is shown in the subsequent figure where it can be seen, four instances of the new inverter design, based on the TDA21240 are added to the board.
-
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442577-28fd2a30-ae97-11e7-8899-a52d929b0692.png)   
-_Schematics of the flying PCB V2_
-
-The inverter layout is shown in the next figure, the main components are the dual Channel Mosfet BSC0925 with driver IR2301S. Compared to our Pinus design, no additional microcontroller is needed to control the four motors while this task is computed inside the main µC XMC4500-144pin. Current measurement (BEMF sensing) of all of the four times three phases are sensed.
-
-![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442584-2d053eb0-ae97-11e7-96c2-78689dda0787.png)   
-_Inverter layout for the flying PCB V2_
-
-## PCB layout
-
-The flying pcb consists of six layers, where everything is within the standard pool of your manufacturers design rules to ensure low manufacturing costs and short time production. The six Layer board offers higher torsional stiffness compared to Version 1, where only four layers are used.
+Based on the requirements depends on section \ref{sec:intro} we decided as follows:
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
 _Altium designer output for the flying PCB design_
 
-## Suggested improvements for further Versions
+For the windows share SAMBA is used. Two shares docintern and docextern was created to save our documents and works. Docintern is the storage for internal EAL documents. Docextern is for the document storage for studends and project members for the EAL lab. For convenience the docintern has a link to the docextern directory.
 
-No design optimisation so far.
+## LINUX Administration
+
+For easier administration of the server webmin is used (see Fig. \ref{fig:webmin}).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+## User Management
+
+At first users are maintained in the in System -$>$ Users and Groups area (see Fig. \ref{fig:webmin}).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+For the lab only two groups, lab and extern, are necessary. Depend on this group the shares docintern and docextern are created. The name of the user is the name that the MCI IT administration has created (see Figure \ref{fig:internalUser} rostaerz).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+If the user has no MCI account the MCI4ME account name without the domain part is used (see Figure \ref{fig:externalUser} as6231).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+## Share Management
+
+To create and administer SAMBA share for windows section Servers $->$ Samba Windows File Sharing is used (see Figure \ref{fig:windowsShare}).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+For SAMBA special users and roles are necessary. To do this, it is necessary to convert the Linux user into a samba user. This is done via the webmin conversion tool. It will be found at  SAMBA share for windows section Servers $->$ Samba Windows $->$ Convert Users (for detail see Figure \ref{fig:convertUser}).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+## GitLab Administration
+
+GIT is the standard Source Code Management System(SCM) right now. But GIT alone is not efficient in a server environment. Therefore SCM servers with a included WIKI, user and project administration are necessary. GitLab is such a system who can do all this requirement. After installation you have to login into the SCM system (see Figure \ref{fig:gitlabLogin}).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+After login to the SCM with your username or your e-mail address you get your dashboard (see Figure \ref{fig:gitlabDashboard})
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+For administration you have to login as root user. Then select the admin area button (top right the gears).
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+In this area it is possible to administer user and project. To add a new user push the New User button. After then following page (Figure \ref{fig:gitlabUser}) opens.
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+To add a new project to the repository push the New Project button. Figure \ref{fig:gitlabProject} is opened.
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+Here you can decide if this project is private, internal or public. Also to which group this project is belonging to.
+
+## Git Client
+
+To Checkout and Commit changes to the GIT Repository the GIT command line can be uses or the TortoiseGit with Windows Explorer integration can be used. For convenience operation with the GIT Server TortoiseGit is recommended. At first you have to install Git for Windows (https://git-for-windows.github.io/). After then you can install TortoiseGit (https://tortoisegit.org/download/). After then you can connect to the GIT Repository (see Figure \ref{fig:tortoisegit}) and download a clone of the project.
+
+![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442589-311aa378-ae97-11e7-833d-03c0fdef6cc2.png)   
+_Altium designer output for the flying PCB design_
+
+## Summary
+
+The server SEAL01 is ready for production work. Next steps are the using of GIT Server with real data.
+
+A backup procedure needs to be implemented.
+
+
 
 
 
