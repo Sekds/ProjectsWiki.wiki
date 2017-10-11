@@ -1,6 +1,6 @@
-* [create an anchor](#introduction)
+* [Introduction](#introduction)
 
-* [Project Overview](https://github.com/Sekds/ProjectsWiki/wiki/Infineon-Designer/Project_Overview)
+* [Project Overview](#project-overview)
 
 ## Introduction	
 Infineon Designer is the first online prototyping engine combining analog and digital simulation functionalities in an internet application. Requiring a web browser only, it is a perfect match for supporting customers in selecting the right product for a defined application. Infineon Designer works intuitively in a very short time and neither installation nor licenses are needed.
