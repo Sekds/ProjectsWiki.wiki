@@ -13,7 +13,7 @@ _Flying PCB Version 1 with satellite receiver_
 
 Flying PCB V1 was designed to fully integrate a quadcopter copter solution on one single PCB, with one Microcontroller XMC4500, including Flightcontroller and Motorcontrol for all four BLDC Motors with Blockkommutation as well as BEMF sensing. Invensense MPU9250 and Pressure Sensor DPS310 are the only external Sensors apart from the XMC4500.
 
-# Hardware description
+## Hardware description
 
 The Flying PCB V1 consists of one XMC4500-144Pin µC, power convertion from Bat+ to 5V and 3.3V including lots of buffer capacitors on each cantilever. The Blockdiagram is shown in figure \ref{fig:flying_pcb_blockdiagram}
 
@@ -35,7 +35,7 @@ The schematics of the sensors and Bluetooth can be seen in figure \ref{fig:flyin
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442177-d1ce83a4-ae95-11e7-80fa-bb32e4b3450f.png)   
 _Schematic flying PCB Bluetooth and Sensors_
 
-# PCB Layout
+## PCB Layout
 
 The flying pcb consists of 4 Layers, where everything is within the standard pool of your manufacturers design rules to ensure low manufacturing costs and short time production.
 
@@ -43,6 +43,6 @@ The flying pcb consists of 4 Layers, where everything is within the standard poo
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442185-d6e3c700-ae95-11e7-8bc9-cfb260960775.png)   
 _Altium designer output for the Larix LTE PCB design_
 
-# Suggested improvements for further Versions
+## Suggested improvements for further Versions
 
 Somehow, the Netlist information in Altium designer was wrong and therefore some pins have been interchanged in the PCB only. The pinout was corrected already in the actual version v1.2.
