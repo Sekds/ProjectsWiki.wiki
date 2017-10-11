@@ -1,5 +1,5 @@
 
 # Infineon Projects Wiki
 
-Project review and documentation developed during Fall 2016. Infineon EAL, Management Center Innsbruck, MCI, Innsbruck at December 2016. [[my internal link|internal-ref]]
+Project review and documentation developed during Fall 2016. [Infineon EAL ](https://www.infineon.com/), [Management Center Innsbruck](https://www.mci.edu/de/), Innsbruck, December 2016. [[my internal link|internal-ref]]
 
