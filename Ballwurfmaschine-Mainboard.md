@@ -1,7 +1,3 @@
-* [Introduction](#introduction)
-
-* [Project Overview](#project-overview)
-
 * [Abstract](#abstract)
 
 * [Introduction](#introduction)
