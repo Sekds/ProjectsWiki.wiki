@@ -10,7 +10,7 @@
 
 # Abstract	
 
-Larix Edison is the first Multicopter which combines the calculation units, both from Infineon and Intel. The Flightcontroller is implemented on the XMC4500 and comunicates over several protocols with the Intel Edison board. Intel Edison provides Wifi and Bluetooth 4.0. The produces PCB is shown in 	\ref{fig:larix_edison_assembled_top} and 			
+Larix Edison is the first Multicopter which combines the calculation units, both from Infineon and Intel. The Flightcontroller is implemented on the XMC4500 and comunicates over several protocols with the Intel Edison board. Intel Edison provides Wifi and Bluetooth 4.0. The produces PCB is shown in the subsequent figures: 			
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31441757-82f3ff44-ae94-11e7-82e2-fcf2c4dac427.jpg)   
 _Larix with Edison computation module top_
@@ -24,7 +24,7 @@ The Larix Edison Flightcontroller Board allows to connect additional Sensors and
 
 # Hardware description
 
-The Larix Edison board is equipped with standard larix hardware which allows to fully implement a working set of drone. Larix is equipped with MPU9250 from Invensense, Pressure Sensor DPS310 from Infineon, Power convertion from Bat+ downto 5V and 3V3 by IFX91041V50 and IFX1117MEV33, two Level shifter for PWM output 5 V - uintended to use with commercial Motor controller,  . Additionally to this standard hardware, Larix Edison provides a TOF (Time of Flight) Sensor VL53L0X on bottom Layer, to measure the distance to ground, intended to use for automated starting and landing in combination with the DPS310 pressure sensor - Sensor fusion needed. Two Levelshifter (LSF0108)interfacing XMC4500(3V3) and Edison(1v8) as well as TOF. The Pinout of the Edison board is shown in \ref{fig:larix_edison_schematics_edison}.
+The Larix Edison board is equipped with standard larix hardware which allows to fully implement a working set of drone. Larix is equipped with MPU9250 from Invensense, Pressure Sensor DPS310 from Infineon, Power convertion from Bat+ downto 5V and 3V3 by IFX91041V50 and IFX1117MEV33, two Level shifter for PWM output 5 V - uintended to use with commercial Motor controller,  . Additionally to this standard hardware, Larix Edison provides a TOF (Time of Flight) Sensor VL53L0X on bottom Layer, to measure the distance to ground, intended to use for automated starting and landing in combination with the DPS310 pressure sensor - Sensor fusion needed. Two Levelshifter (LSF0108)interfacing XMC4500(3V3) and Edison(1v8) as well as TOF. The Pinout of the Edison board is shown in the following figure.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31441804-967f3a06-ae94-11e7-8ce2-7c75ac378cc7.png)   
 _Schematics of the Edison computation module_
