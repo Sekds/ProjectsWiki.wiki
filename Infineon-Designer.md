@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/Sekds/ProjectsWiki/wiki/Infineon-Designer/Introduction)
+* [create an anchor](#introduction)
 
 * [Project Overview](https://github.com/Sekds/ProjectsWiki/wiki/Infineon-Designer/Project_Overview)
 
@@ -15,39 +15,33 @@ The unique feature of the Infineon Designer is the combination of the analog sim
 
 For example a simple boost converter with an XMC2Go Kit was created. The output voltage is controlled by the XMC. Therefore a PI controller was written in DAVE.
 
-![Boost Converter Simulation](https://user-images.githubusercontent.com/32700804/31432935-372388c6-ae78-11e7-804a-dbdb7a18e9ad.jpg)
-
+![Boost Converter Simulation](https://user-images.githubusercontent.com/32700804/31432935-372388c6-ae78-11e7-804a-dbdb7a18e9ad.jpg)   
 _Boost Converter Simulation_
 
 To compare the simulation results with the "real world" the boost converter was also designed as hardware.
 
-![Boost Converter Board Design](https://user-images.githubusercontent.com/32700804/31432941-3c1b7852-ae78-11e7-8944-d00e3ba95d4f.jpg)
-
+![Boost Converter Board Design](https://user-images.githubusercontent.com/32700804/31432941-3c1b7852-ae78-11e7-8944-d00e3ba95d4f.jpg)   
 _Boost Converter Board Design_
 
 In the following figures the results of the simulation compared to the oscilloscope are shown.
 
-![Simulation Result Boost Converter Half to Full Load](https://user-images.githubusercontent.com/32700804/31432957-46e4f8a8-ae78-11e7-936a-954dd4a677d7.jpg)
-
+![Simulation Result Boost Converter Half to Full Load](https://user-images.githubusercontent.com/32700804/31432957-46e4f8a8-ae78-11e7-936a-954dd4a677d7.jpg)   
 _Simulation Result Boost Converter Half to Full Load_
 
-![Measurement Results Boost Converter Half to Full Load](https://user-images.githubusercontent.com/32700804/31432973-4f21953a-ae78-11e7-9e6c-dd8be1c2d4e5.jpg)
-
+![Measurement Results Boost Converter Half to Full Load](https://user-images.githubusercontent.com/32700804/31432973-4f21953a-ae78-11e7-9e6c-dd8be1c2d4e5.jpg)   
 _Measurement Results Boost Converter Half to Full Load_
 
 Another project where we are working on is the E-cigarette. The task is to control the temperature of the heating coil via the thermal behavior of the resistance of the heating coil. Therefore the current through the coil is measured. (Detailed explanations see project overview EZITROL)
 In a first approach a PROFET-TM BTS50050 is used to drive the coil and measure the current through the coil. To simulate the coil with a PTC behavior following circuit is used.
 
-![E Cigarette schematic](https://user-images.githubusercontent.com/32700804/31432989-56df3912-ae78-11e7-8892-f62bf3cc9dae.jpg)
-
+![E Cigarette schematic](https://user-images.githubusercontent.com/32700804/31432989-56df3912-ae78-11e7-8892-f62bf3cc9dae.jpg)   
 _E Cigarette Schematic_
 
 The switch on behavior is similar to a PT1 system. Therefore the output voltage of the PROFET-TM is connected to a PT1 simulation block. To get the resulting temperature the output of the PT1 block is boosted. To influence the coil resistance a voltage source in placed in series to the coil. This voltage source changes its output depending on the temperature. The current is measured via the sense pin IS of the PROFET-TM. 
 
 The simulation results of a unit step at the input IN of the PROFET-TM can be seen in the next figure.
 
-![Simulation Result Of The E-Cigarette Power Stage](https://user-images.githubusercontent.com/32700804/31433018-63c87486-ae78-11e7-982d-e7e41f279f7a.jpg)
-
+![Simulation Result Of The E-Cigarette Power Stage](https://user-images.githubusercontent.com/32700804/31433018-63c87486-ae78-11e7-982d-e7e41f279f7a.jpg)   
 _Simulation Result Of The E-Cigarette Power Stage_
 
 In the next phase it is planned to verify all the peripherals of the XMC's models as well as to design and implement more circuits and fill the simulator with more content. All the different circuits can be found on the [Infineon Homepage](https://www.infineon.com/cms/en/tools/landing/ifxdesigner.html?intc=0520029ifxd).
