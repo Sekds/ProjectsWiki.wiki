@@ -93,10 +93,10 @@ These test where all carried out under the same environmental conditions and wit
   + device board quantity
   + load and two device boards
 - Load regulation with varying
- + load voltage
- + distance	
+  + load voltage
+  + distance	
 - Load Variation with varying
- + distance
+  + distance
 
 
 The most important measurement is the Peak Performance measurement over varying distance, see the subsequent figure.
