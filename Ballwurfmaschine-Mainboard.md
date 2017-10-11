@@ -23,7 +23,7 @@ The µC will get the desired ball position (receiver coordinates relative to the
 
 ## Hardware Description
 
-The Schematics are derived from the XMC4500 Relax kit, where additional interfaces for the Encoders including Level shift to 24V, an audio module, XBee Wifi module and the daisy chain communication is added. The schematics are shown in the following figure.
+The Schematics are derived from the XMC4500 Relax kit, where additional interfaces for the Encoders including Level shift to 24 V, an audio module, XBee Wifi module and the daisy chain communication is added. The schematics are shown in the following figure.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31443109-c699fb32-ae98-11e7-968f-0a4df762d26b.png)   
 _Ball throwing machine mainboard_
