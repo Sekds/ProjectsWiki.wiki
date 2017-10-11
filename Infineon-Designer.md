@@ -39,7 +39,7 @@ In a first approach a PROFET-TM BTS50050 is used to drive the coil and measure t
 
 _E Cigarette Schematic_
 
-The switch on behavior is similar to a PT1 system. Therefore the output voltage of the PROFET\textsuperscript{TM} is connected to a PT1 simulation block. To get the resulting temperature the output of the PT1 block is boosted. To influence the coil resistance a voltage source in placed in series to the coil. This voltage source changes its output depending on the temperature. The current is measured via the sense pin IS of the PROFET-TM. 
+The switch on behavior is similar to a PT1 system. Therefore the output voltage of the PROFET-TM is connected to a PT1 simulation block. To get the resulting temperature the output of the PT1 block is boosted. To influence the coil resistance a voltage source in placed in series to the coil. This voltage source changes its output depending on the temperature. The current is measured via the sense pin IS of the PROFET-TM. 
 
 The simulation results of a unit step at the input IN of the PROFET-TM can be seen in the next figure.
 
@@ -47,5 +47,4 @@ The simulation results of a unit step at the input IN of the PROFET-TM can be se
 
 _Simulation Result Of The E-Cigarette Power Stage_
 
-In the next phase it is planned to verify all the peripherals of the XMC's models as well as to design and implement more circuits and fill the simulator with more content.\newline\newline
-All the different circuits can be found on the [Infineon Homepage](https://www.infineon.com/cms/en/tools/landing/ifxdesigner.html?intc=0520029ifxd)
+In the next phase it is planned to verify all the peripherals of the XMC's models as well as to design and implement more circuits and fill the simulator with more content. All the different circuits can be found on the [Infineon Homepage](https://www.infineon.com/cms/en/tools/landing/ifxdesigner.html?intc=0520029ifxd).
