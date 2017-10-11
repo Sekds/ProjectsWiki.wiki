@@ -2,14 +2,10 @@
 Infineon Designer is the first online prototyping engine combining analog and digital simulation functionalities in an internet application. Requiring a web browser only, it is a perfect match for supporting customers in selecting the right product for a defined application. Infineon Designer works intuitively in a very short time and neither installation nor licenses are needed.
 
 ## Project Overview
-The EAL task was to create and to simulate circuits. Therefore a lot of circuits application notes from the Infineon homepage where used. Also all circuits from the different projects of the EAL where implemented. For example the PINUS Board which is used to drive the motors of the drones.
+The EAL task was to create and to simulate circuits. Therefore a lot of circuits application notes from the Infineon homepage were used. Also all circuits from the different projects of the EAL were implemented. For example the PINUS Board which is employed to drive the motors of the drones.
 
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.7\textwidth]{grafics/PinusBoardSim.jpg}
-	\caption{PINUS Board Simulation}
-	\label{fig:PinusBoardSim}
-\end{figure}
+![My Unicorn](https://github.com/unicorn.png)
+
 The unique feature of the Infineon Designer is the combination of the analog simulation and the digital simulation. During the project more and more XMC Spice models were available. To test these models, small circuits were made.
 
 For example a simple boost converter with an XMC2Go Kit was created. The output voltage is controlled by the XMC. Therefore a PI controller was written in DAVE.
