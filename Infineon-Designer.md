@@ -37,11 +37,11 @@ In a first approach a PROFET\textsuperscript{TM} BTS50050 is used to drive the c
 
 ![E Cigarette schematic](https://user-images.githubusercontent.com/32700804/31432989-56df3912-ae78-11e7-8892-f62bf3cc9dae.jpg)
 
-_E Cigarette schematic_
+_E Cigarette Schematic_
 
-The switch on behavior is similar to a PT1 system. Therefore the output voltage of the PROFET\textsuperscript{TM} is connected to a PT1 simulation block. To get the resulting temperature the output of the PT1 block is boosted. To influence the coil resistance a voltage source in placed in series to the coil. This voltage source changes its output depending on the temperature. The current is measured via the sense pin IS of the PROFET\textsuperscript{TM}. 
+The switch on behavior is similar to a PT1 system. Therefore the output voltage of the PROFET\textsuperscript{TM} is connected to a PT1 simulation block. To get the resulting temperature the output of the PT1 block is boosted. To influence the coil resistance a voltage source in placed in series to the coil. This voltage source changes its output depending on the temperature. The current is measured via the sense pin IS of the PROFET-TM. 
 
-The simulation results of a unit step at the input IN of the PROFET\textsuperscript{TM} can be seen in the next figure.
+The simulation results of a unit step at the input IN of the PROFET-TM can be seen in the next figure.
 
 ![Simulation Result Of The E-Cigarette Power Stage](https://user-images.githubusercontent.com/32700804/31433018-63c87486-ae78-11e7-982d-e7e41f279f7a.jpg)
 
