@@ -33,7 +33,7 @@ _Simulation Result Boost Converter Half to Full Load_
 _Measurement Results Boost Converter Half to Full Load_
 
 Another project where we are working on is the E-cigarette. The task is to control the temperature of the heating coil via the thermal behavior of the resistance of the heating coil. Therefore the current through the coil is measured. (Detailed explanations see project overview EZITROL)
-In a first approach a PROFET\textsuperscript{TM} BTS50050 is used to drive the coil and measure the current through the coil. To simulate the coil with a PTC behavior following circuit is used.
+In a first approach a PROFET-TM BTS50050 is used to drive the coil and measure the current through the coil. To simulate the coil with a PTC behavior following circuit is used.
 
 ![E Cigarette schematic](https://user-images.githubusercontent.com/32700804/31432989-56df3912-ae78-11e7-8892-f62bf3cc9dae.jpg)
 
