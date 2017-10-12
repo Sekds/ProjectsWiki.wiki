@@ -66,7 +66,7 @@ To create and administer SAMBA share for windows section Servers -> Samba Window
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31444452-8cdd5d22-ae9c-11e7-8ce7-ae959caf37c4.png)   
 _Altium designer output for the flying PCB design_
 
-For SAMBA special users and roles are necessary. To do this, it is necessary to convert the Linux user into a samba user. This is done via the webmin conversion tool. It will be found at  SAMBA share for windows section Servers $->$ Samba Windows $->$ Convert Users:
+For SAMBA special users and roles are necessary. To do this, it is necessary to convert the Linux user into a samba user. This is done via the webmin conversion tool. It will be found at  SAMBA share for windows section Servers $->$ Samba Windows -> Convert Users:
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31444459-90ee59ac-ae9c-11e7-8f1c-b449116aafca.png)   
 _Altium designer output for the flying PCB design_
