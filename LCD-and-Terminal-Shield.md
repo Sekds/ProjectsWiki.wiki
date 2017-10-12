@@ -2,7 +2,7 @@
 
 * [Introduction](#introduction)
 
-* [Block diagram XMC 4500 RELAX/RELAX LITE KITV1](#block-diagram-xmc-4500-relax/relax-lite-kitv1)
+* [Block diagram XMC 4500 RELAX RELAX LITE KITV1](#block-diagram-xmc-4500-relax-relax-lite-kitv1)
 
 * [Terminal Shield](#terminal-shield)
 
