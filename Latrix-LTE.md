@@ -6,7 +6,7 @@
 
 * [PCB Layout](#pcb-layout)
 
-* [Suggested Improvements for further Versions](#Suggested-improvements-for-further-versions)
+* [Suggested Improvements for further Versions](#suggested-improvements-for-further-versions)
 
 ## Abstract												
 Larix LTE is world's first drone demonstration board that is equipped with a LTE modem. The flightcontroller forwards specific data to the modem which streams this information into a cloud. That allows wireless monitoring current information like rotor speed or orientation of the drone in realtime. It would be also possible to control the drone by setting different waypoints and allow autonomous flying.
