@@ -22,7 +22,7 @@ Flying PCB V1 was designed to fully integrate a quadcopter copter solution on on
 
 ## Hardware Description
 
-The Flying PCB V1 consists of one XMC4500-144Pin µC, power convertion from Bat+ to 5V and 3.3V including lots of buffer capacitors on each cantilever. The Blockdiagram is shown in figure \ref{fig:flying_pcb_blockdiagram}
+The Flying PCB V1 consists of one XMC4500-144Pin µC, power convertion from Bat+ to 5V and 3.3V including lots of buffer capacitors on each cantilever. The Blockdiagram is shown in the following figure:
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442161-c1755366-ae95-11e7-89ef-b921315f0478.png)   
 _Blockdiagram of the Flying PCB V1_
