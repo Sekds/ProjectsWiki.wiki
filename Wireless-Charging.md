@@ -8,6 +8,7 @@
 
 * [Measurement](#measurement)
 
+\alpha
 ## Abstract													
 Many huge companies are working and improving on different concepts of wireless charging. The automotive industry uses wireless charging for different on-board applications. Moreover there are projects on using the wireless charging technique for charging an E-car during driving. Currently realized wireless charging applications are more focused on daily used devices such as smartphones, wearable devices and others.
 
