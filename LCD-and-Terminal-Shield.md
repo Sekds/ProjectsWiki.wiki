@@ -15,7 +15,7 @@ The LCD and Terminal Shield are designed to connect easily and quickly hardware 
 
 ## Block diagram XMC 4500 RELAX/RELAX LITE KIT-V1	
 
-The block diagram in Fig. \ref{fig:XMCRK} shows the main components of the XMC4500 Relax/Relax Lite Kit-V1 and their interconnections. There are following main building blocks:
+The block diagram in the following figure shows the main components of the XMC4500 Relax/Relax Lite Kit-V1 and their interconnections. There are following main building blocks:
 
 + XMC4500 Microcontroller
 + On-board USB debugger
