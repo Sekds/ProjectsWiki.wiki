@@ -27,17 +27,17 @@ The Flying PCB V1 consists of one XMC4500-144Pin µC, power convertion from Bat+
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442161-c1755366-ae95-11e7-89ef-b921315f0478.png)   
 _Blockdiagram of the Flying PCB V1_
 
-The overview schematic design is shown in \ref{fig:flying_pcb_schematics_overview} where it can be seen, four instances of pinus inverter are added to the board.
+The overview schematic design is shown in the next figure where it can be seen, four instances of pinus inverter are added to the board.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442173-cbcd6f88-ae95-11e7-94d8-ebd210ec5f5b.png)   
 _Schematics of the Flying PCB V1_
 
-The pinus board layout is shown in \ref{fig:flying_pcb_pinus_schematics}, the main components are the dual Channel Mosfet BSC0925 with driver IR2301S. Compared to our Pinus design, no additional microcontroller is needed to control the four motors while this task is computed inside the main µC XMC4500-144pin. Current measurement (BEMF sensing) of all of the four times three phases are sensed.
+The pinus board layout is shown in subsequent figure, the main components are the dual Channel Mosfet BSC0925 with driver IR2301S. Compared to our Pinus design, no additional microcontroller is needed to control the four motors while this task is computed inside the main µC XMC4500-144pin. Current measurement (BEMF sensing) of all of the four times three phases are sensed.
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442176-d06c539c-ae95-11e7-90d2-4450fa560b79.png)   
 _Pinout GPIOs on the XMC4500_
 
-The schematics of the sensors and Bluetooth can be seen in figure \ref{fig:flying_pcb_pinus_schematics_sensors}.
+The schematics of the sensors and Bluetooth can be seen in the following depiction:
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31442177-d1ce83a4-ae95-11e7-80fa-bb32e4b3450f.png)   
 _Schematic flying PCB Bluetooth and Sensors_
