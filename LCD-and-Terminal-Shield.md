@@ -13,7 +13,7 @@
 
 The LCD and Terminal Shield are designed to connect easily and quickly hardware and a Display to the Infineon XMC 4500 Relax/Relax Lite Kit. For more information about the Relax Kit please visit the website of [Infineon](http://www.infineon.com/dgdl/Board_Users_Manual_XMC4500_Relax_Kit-V1).
 
-## Block diagram XMC 4500 RELAX/RELAX LITE KIT-V1	
+## Block diagram XMC 4500 RELAX/RELAX LITE KIT V1	
 
 The block diagram in the following figure shows the main components of the XMC4500 Relax/Relax Lite Kit-V1 and their interconnections. There are following main building blocks:
 
