@@ -1,7 +1,5 @@
 * [Abstract](#abstract)
 
-* [Introduction](#introduction)
-
 * [Block diagram XMC 4500 RELAX RELAX LITE KIT V1](#block-diagram-xmc-4500-relax-relax-lite-kit-v1)
 
 * [Terminal Shield](#terminal-shield)
