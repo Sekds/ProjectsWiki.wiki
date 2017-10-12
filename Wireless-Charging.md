@@ -62,7 +62,7 @@ In addition to that, inductive parasitics where added to fit the simulated resul
 ![ltspice_simulation_refinement](https://user-images.githubusercontent.com/32700804/31436741-1e3608d8-ae83-11e7-9dc6-451152cd27ec.png)   
 _Simulation refinement_
 
-The next important step is the rebuilding of the receiving side, see figure \ref{fig:receiving_side}, and connecting it to the transmit side by a certain coupling factor which is dependent on the location where the Rx coil is placed on the Tx coil and also on the horizontal distance between each other.
+The next important step is the rebuilding of the receiving side, see next figure, and connecting it to the transmit side by a certain coupling factor which is dependent on the location where the Rx coil is placed on the Tx coil and also on the horizontal distance between each other.
 
 ![ltspice_rx_side](https://user-images.githubusercontent.com/32700804/31436747-23888ab8-ae83-11e7-9d2f-b28d5f7e9c64.png)
 _Simulation model of the receiving side_
@@ -80,9 +80,9 @@ Parallel to the simulations, measurements of the GaN development board where mad
 
 - Peak Performance: fixed load resistance by variable supply voltage,
 - Load Variation: fixed supply voltage by variable DC load resistance and
-- Load Regulation: fixed load voltage by variable load resistance.\cite{Roo15}
+- Load Regulation: fixed load voltage by variable load resistance.
 
-The peak performance test is used to determine the optimal performance of the system, the load variation test is used to determine the efficiency of the system under different load currents and the load regulation test is used to emulate a system with load voltage regulation \cite{Roo15}. In addition also the switching voltages are measured which are used to refine the simulation with parasitics to fit more the real world.
+The peak performance test is used to determine the optimal performance of the system, the load variation test is used to determine the efficiency of the system under different load currents and the load regulation test is used to emulate a system with load voltage regulation. In addition also the switching voltages are measured which are used to refine the simulation with parasitics to fit more the real world.
 
 These test where all carried out under the same environmental conditions and with the same lab equipment and setting but with changing z-distance between Tx and Rx coil which has a high influence on the measured efficiencies Following measurements where carried out:
 
