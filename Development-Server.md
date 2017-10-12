@@ -44,7 +44,7 @@ _Altium designer output for the flying PCB design_
 
 ## User Management
 
-At first users are maintained in the in System -$>$ Users and Groups area:
+At first users are maintained in the in System -> Users and Groups area:
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31444415-7d235382-ae9c-11e7-8d33-2d2a2a852f24.png)   
 _Altium designer output for the flying PCB design_
