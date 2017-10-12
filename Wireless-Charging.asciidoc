@@ -18,7 +18,8 @@ Wireless charging is a huge topic for which several standards are defined where 
 The aim is to rebuild an existing board from EPC, see the subsequent figure, further called amplifier board, based on GaN drivers and GaN MosFET's. The amplifier board includes the pre-regulator, an oscillator, a full bridge and a ZVS coil. Onto this amplifier board a transmitting coil can then be connected. The new board design should fulfill the same tasks as the EPC Board but build up with silicon MosFET's and IFX components. Further the pre-regulator circuit is completely new and uses a XMC to measure the output voltage of the step down converter which is an IFX81481. The pre-regulator, controls the supply voltage for the following full bridge. The full bridge works in ZVS mode and delivers the power for the transmitting coil. 
 [epc9506]
 
-image:https://user-images.githubusercontent.com/32700804/31436264-beb6e788-ae82-11e7-9f48-483261a02090.jpg   
+image: /user-images.githubusercontent.com/32700804/31436264-beb6e788-ae82-11e7-9f48-483261a02090.jpg  
+ 
 _EPC9506 amplifier board used as reference design_
 
 For simulations also the corresponding source coil and a device coil are used. They are represented in the following figures.
