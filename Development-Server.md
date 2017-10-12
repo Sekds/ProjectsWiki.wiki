@@ -61,7 +61,7 @@ _Altium designer output for the flying PCB design_
 
 ## Share Management
 
-To create and administer SAMBA share for windows section Servers $->$ Samba Windows File Sharing is used:
+To create and administer SAMBA share for windows section Servers -> Samba Windows File Sharing is used:
 
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31444452-8cdd5d22-ae9c-11e7-8ce7-ae959caf37c4.png)   
 _Altium designer output for the flying PCB design_
