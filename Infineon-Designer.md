@@ -11,8 +11,10 @@ The EAL task was to create and to simulate circuits. Therefore a lot of circuits
 ![PINUS Board Simulation](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg)   
 *_PINUS board simulation_*
 
-
-{% include image.html url="https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg" description="_PINUS board simulation_" %}
+<figure>
+  <img src="https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg" alt="PINUS Board Simulation"/>
+  <figcaption>_PINUS Board Simulation_</figcaption>
+</figure>
 
 The unique feature of the Infineon Designer is the combination of the analog simulation and the digital simulation. During the project more and more XMC Spice models were available. To test these models, small circuits were made.
 
