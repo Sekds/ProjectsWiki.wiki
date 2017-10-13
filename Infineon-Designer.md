@@ -16,6 +16,10 @@ The EAL task was to create and to simulate circuits. Therefore a lot of circuits
   <figcaption>_PINUS Board Simulation_</figcaption>
 </figure>
 
+| ![space-1.jpg](https://user-images.githubusercontent.com/32700804/31432900-1ba72a26-ae78-11e7-8f20-bf16a8c9a360.jpg) | 
+|:--:| 
+| *_PINUS Board Simulation_* |
+
 The unique feature of the Infineon Designer is the combination of the analog simulation and the digital simulation. During the project more and more XMC Spice models were available. To test these models, small circuits were made.
 
 For example a simple boost converter with an XMC2Go Kit was created. The output voltage is controlled by the XMC. Therefore a PI controller was written in DAVE.
