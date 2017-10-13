@@ -47,3 +47,5 @@ The simulation results of a unit step at the input IN of the PROFET-TM can be se
 _Simulation result Of The E-cigarette power stage_
 
 In the next phase it is planned to verify all the peripherals of the XMC's models as well as to design and implement more circuits and fill the simulator with more content. All the different circuits can be found on the [Infineon Homepage](https://www.infineon.com/cms/en/tools/landing/ifxdesigner.html?intc=0520029ifxd).
+
+<math>\acute{\hat{a}}=a+5+\frac{1}{2}</math>
